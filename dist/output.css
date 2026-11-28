@@ -336,9 +336,6 @@
   .\!bg-brown {
     background-color: var(--color-brown) !important;
   }
-  .\!bg-steel {
-    background-color: var(--color-steel) !important;
-  }
   .bg-\[\#7393a4\] {
     background-color: #7393a4;
   }
@@ -949,7 +946,7 @@
     transform-origin: bottom;
     object-fit: contain;
     object-position: bottom;
-    transform: scale(1.18);
+    transform: scale(1.12);
   }
   .folders {
     position: relative;
