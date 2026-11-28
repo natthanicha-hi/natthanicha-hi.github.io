@@ -109,7 +109,7 @@ window.LANG.en = {
   "m": "Your Email*",
   "g_ph": "Hello Natthanicha, our company is interested in talking about the internship...",
   "g": "Message*",
-  "send": "Send Email ↗",
+  "send": "Send Email ↗&#xFE0E;",
   "note": "Your message will be sent to natthanicha.hi67@gmail.com",
   "brand": "Natthanicha<br>Hinhan"
 };

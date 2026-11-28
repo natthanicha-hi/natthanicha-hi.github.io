@@ -91,6 +91,7 @@
   .hero-desc { @apply my-6 text-[0.95rem]; }
   .hero-photo { @apply relative mx-auto aspect-[370/461] w-full max-w-[23.125rem] outline-none; }
   .hero-photo > img:first-child { @apply object-cover object-bottom; }
+  
   /* ตัวคน: อยากให้ใหญ่ขึ้นเพิ่ม width, ขยับซ้ายขวาแก้ left */
   .hero-person { @apply absolute bottom-0 left-[-7%] h-auto w-[107%] max-w-none origin-bottom transition duration-500; }
   .hero-photo:hover .hero-person, .hero-photo:focus .hero-person { transform: scale(1.05); filter: drop-shadow(0 12px 14px rgb(0 0 0 / .35)); }
@@ -159,6 +160,7 @@
   .tape { @apply overflow-hidden whitespace-nowrap bg-brown py-2 text-2xl font-bold text-steel; }
   .tape-track { @apply flex w-max; animation: marquee 50s linear infinite; }
   .gallery-track { @apply flex w-max; }
+  
   /* ความสูงแถวรูป: รูปแนวตั้งเต็มแถว รูปแนวนอนซ้อนสองรูป */
   .gallery-track > * { @apply mr-1 shrink-0; }
   .gallery-track > img { @apply h-[15rem] w-auto max-w-none; }
@@ -178,6 +180,7 @@
   .contact-row:hover { transform: translateX(14px); border-color: var(--color-gold); }
   .contact-row .go { color: var(--color-cream); transition: color .3s; }
   .contact-row:hover .go { color: var(--color-gold); }
+  
   /* แถบสีอ่อนยาวสุดขอบซ้ายขวา */
   .contact-list { @apply relative py-2; }
   .contact-list::before { content: ""; position: absolute; top: 0; bottom: 0; left: -100vw; right: -200vw; z-index: -1; background: #523a30; }
@@ -197,6 +200,7 @@
   .tape { @apply overflow-hidden whitespace-nowrap bg-brown py-2 text-2xl font-bold text-steel; }
   .tape-track { @apply flex w-max; animation: marquee 50s linear infinite; }
   .gallery-track { @apply flex w-max; }
+  
   /* ความสูงแถวรูป: รูปแนวตั้งเต็มแถว รูปแนวนอนซ้อนสองรูป */
   .gallery-track > * { @apply mr-1 shrink-0; }
   .gallery-track > img { @apply h-[15rem] w-auto max-w-none; }
@@ -216,6 +220,7 @@
   .contact-row:hover { transform: translateX(14px); border-color: var(--color-gold); }
   .contact-row .go { color: var(--color-cream); transition: color .3s; }
   .contact-row:hover .go { color: var(--color-gold); }
+  
   /* แถบสีอ่อนยาวสุดขอบซ้ายขวา */
   .contact-list { @apply relative py-2; }
   .contact-list::before { content: ""; position: absolute; top: 0; bottom: 0; left: -100vw; right: -200vw; z-index: -1; background: #523a30; }
@@ -223,13 +228,11 @@
   .send { @apply w-full cursor-pointer rounded-full bg-brown py-1.5 font-bold text-gold transition hover:bg-gold hover:text-brown; }
 
   /* ข้อความ/การ์ดเลื่อนขึ้นตามการสกรอล (--p มาจาก animations.js) */
-
   /* ขั้นตอน 01-05: ชี้แล้วเปลี่ยนเป็นน้ำเงินเข้ม */
   .num { transition: background-color .25s, color .25s; }
   .step:hover .num { background: var(--color-navy); color: var(--color-cream); }
 
   /* เส้นไทม์ไลน์แบบหลอดพลัง: เส้นอ่อนอยู่ตลอด สีเข้มเติมตามการเลื่อน */
-
   .info-gpa { @apply inline-block transition-colors; }
   .info-gpa:hover { color: #ffe3a3; }
 }
@@ -247,6 +250,7 @@
   .hero-inner { display: block; height: 31.25rem; padding-top: 0; }
   .hero-text > * { position: absolute; margin: 0; left: 2rem; z-index: 10; }
   .hero-top { top: 4.55rem; }
+  
   /* ชื่อและตำแหน่งชิดขวาแนวเดียวกัน (เลยเข้าไปในรูป) */
   .hero-text > .hero-name, .hero-text > .hero-role { width: 41.1rem; text-align: right; white-space: nowrap; }
   .hero-name { top: 8rem; font-size: 6.35rem; }
@@ -267,3 +271,15 @@
 @font-face { font-family: "Prompt"; font-weight: 500; font-display: swap; src: url("../assets/fonts/prompt-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2122,U+2191,U+2193,U+2212,U+2215; }
 @font-face { font-family: "Prompt"; font-weight: 600; font-display: swap; src: url("../assets/fonts/prompt-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2122,U+2191,U+2193,U+2212,U+2215; }
 @font-face { font-family: "Prompt"; font-weight: 700; font-display: swap; src: url("../assets/fonts/prompt-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2122,U+2191,U+2193,U+2212,U+2215; }
+
+/* ===== ตัวหนังสือบนพื้นน้ำตาลให้ชัดขึ้น ===== */
+header,                /* แถบเมนู */
+#home > .bg-brown,     /* แถบข้อมูลหน้าแรก */
+#contact {             /* หน้าติดต่อ */
+  color: #c3d0d8;
+}
+
+/* ชื่อหลักสูตร วท.บ. เป็นสีขาว (ทั้งไทยและอังกฤษ) */
+[data-i18n="p1"] {
+  color: #ffffff;
+}

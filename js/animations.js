@@ -60,7 +60,7 @@ window.addEventListener("load", () => {
   });
   track.querySelectorAll("img").forEach((img) => (img.draggable = false));
 
-  const SPEED = 60; // พิกเซลต่อวินาที (มาก = เร็ว)
+  const SPEED = 30; // พิกเซลต่อวินาที (มาก = เร็ว)
   const auto = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   let position = 0, last = 0, hover = false, dragging = false, startX = 0, startScroll = 0, moved = 0;
 
