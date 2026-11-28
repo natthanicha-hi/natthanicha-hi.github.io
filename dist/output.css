@@ -220,8 +220,8 @@
   .right-0 {
     right: 0px;
   }
-  .-bottom-6 {
-    bottom: calc(var(--spacing) * -6);
+  .-bottom-5 {
+    bottom: calc(var(--spacing) * -5);
   }
   .bottom-0 {
     bottom: 0px;
@@ -943,10 +943,13 @@
   }
   .about-photo img {
     position: relative;
+    z-index: 10;
     height: 100%;
     width: 100%;
+    transform-origin: bottom;
     object-fit: contain;
     object-position: bottom;
+    transform: scale(1.18);
   }
   .folders {
     position: relative;

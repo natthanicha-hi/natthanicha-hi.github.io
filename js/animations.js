@@ -41,7 +41,7 @@ document.fonts.ready.then(() => { followScroll(); moveLine(); });
 followScroll();
 moveLine();
 
-// ===== รูปกิจกรรม: เลื่อนเองช้าๆ และลากเลื่อนเองได้ =====
+// ===== รูปกิจกรรม: เลื่อนเองช้าๆ จนถึงรูปสุดท้ายแล้วหยุด ลากเลื่อนเองได้ =====
 window.addEventListener("load", () => {
   const gallery = document.querySelector(".gallery");
   const track = document.querySelector(".gallery-track");
@@ -58,24 +58,18 @@ window.addEventListener("load", () => {
     }
     pair.appendChild(img);
   });
-
-  const photos = [...track.children];
-  const addSet = () => photos.forEach((el) => track.appendChild(el.cloneNode(true)));
-  let sets = 1;
-  while (track.scrollWidth < gallery.clientWidth && sets < 8) { addSet(); sets++; }
-  [...track.children].forEach((el) => track.appendChild(el.cloneNode(true))); // อีกครึ่งไว้วนต่อ
   track.querySelectorAll("img").forEach((img) => (img.draggable = false));
 
-  const SPEED = 30; // พิกเซลต่อวินาที (มาก = เร็ว)
+  const SPEED = 60; // พิกเซลต่อวินาที (มาก = เร็ว)
   const auto = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   let position = 0, last = 0, hover = false, dragging = false, startX = 0, startScroll = 0, moved = 0;
 
   function tick(time) {
     const dt = Math.min(time - last, 100) / 1000;
     last = time;
-    const half = track.scrollWidth / 2;
-    if (auto && !hover && !dragging) {
-      position = (position + SPEED * dt) % half;
+    const end = gallery.scrollWidth - gallery.clientWidth;
+    if (auto && !hover && !dragging && position < end - 1) {
+      position = Math.min(position + SPEED * dt, end);
       gallery.scrollLeft = position;
     } else {
       position = gallery.scrollLeft;
@@ -99,6 +93,7 @@ window.addEventListener("load", () => {
   });
   window.addEventListener("pointerup", () => (dragging = false));
   gallery.addEventListener("dragstart", (e) => e.preventDefault());
+
   // ถ้าเป็นการลาก ไม่ต้องเปิดลิงก์
   gallery.addEventListener("click", (e) => { if (moved > 5) e.preventDefault(); });
 });

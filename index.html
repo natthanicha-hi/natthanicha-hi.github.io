@@ -1,208 +1,478 @@
 <!doctype html>
 <html lang="th">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Natthanicha | Co-op Student</title>
-  <link rel="stylesheet" href="dist/output.css">
-  <script>document.documentElement.classList.add("js")</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Natthanicha | Co-op Student</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <script>document.documentElement.classList.add("js")</script>
 </head>
+
 <body class="bg-cream font-sans text-navy">
-  <header class="sticky top-0 z-50 bg-brown text-steel">
-    <div class="container-main flex flex-wrap items-center justify-between gap-x-4 py-3">
-      <a href="#home" class="flex items-center gap-2 font-bold leading-tight"><img src="assets/images/logo-gold.png" alt="" class="logo-img"><span data-i18n="brand">ณัฐนิชา<br>หิ้นฮั้น</span></a>
-      <nav id="menu" class="site-nav"><a href="#home" class="nav-link"><span data-i18n="nav_home">หน้าแรก</span></a><a href="#about" class="nav-link"><span data-i18n="nav_about">เกี่ยวกับ</span></a><a href="#education" class="nav-link"><span data-i18n="nav_education">การศึกษา</span></a><a href="#projects" class="nav-link"><span data-i18n="nav_projects">ผลงาน</span></a><a href="#skills" class="nav-link"><span data-i18n="nav_skills">ทักษะ</span></a><a href="#contact" class="nav-link"><span data-i18n="nav_contact">ติดต่อ</span></a><span id="nav-line"></span></nav>
-      <div class="flex shrink-0 gap-1 text-sm font-semibold"><button type="button" class="lang-btn" data-lang="th">TH</button><span>|</span><button type="button" class="lang-btn" data-lang="en">EN</button></div>
-      <button type="button" id="menu-btn" class="menu-btn" aria-label="เมนู" aria-controls="menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    </div>
-  </header>
-  <main>
-    <!-- ===== หน้าแรก ===== -->
-    <section id="home" class="paper relative isolate overflow-hidden">
-      <div class="container-main hero-inner">
-        <div class="hero-text">
-          <p class="hero-top" data-i18n="h_top">นักศึกษาชั้นปีที่ 3 สาขาเทคโนโลยีดิจิทัลทางการแพทย์ มหาวิทยาลัยวลัยลักษณ์</p>
-          <h1 class="hero-name" data-i18n="h_name">ณัฐนิชา หิ้นฮั้น</h1>
-          <p class="hero-role" data-i18n="h_role">นักศึกษาสหกิจศึกษา</p>
-          <p class="hero-desc" data-i18n="h_desc">นักศึกษาชั้นปีที่ 3 สาขาเทคโนโลยีดิจิทัลทางการแพทย์<br>ที่มีความสนใจด้าน Data Science,<br>Data Analytics และ Artificial Intelligence<br>มหาวิทยาลัยวลัยลักษณ์</p>
-          <div class="deco-dots" aria-hidden="true"></div>
+    <header class="sticky top-0 z-50 bg-brown text-steel">
+        <div class="container-main flex flex-wrap items-center justify-between gap-x-4 py-3">
+            <a href="#home" class="flex items-center gap-2 font-bold leading-tight">
+                <img src="assets/images/logo-gold.png" alt="" class="logo-img">
+                <span data-i18n="brand">ณัฐนิชา<br>หิ้นฮั้น</span></a>
+            <nav id="menu" class="site-nav"><a href="#home" class="nav-link"><span
+                        data-i18n="nav_home">หน้าแรก</span></a><a href="#about" class="nav-link"><span
+                        data-i18n="nav_about">เกี่ยวกับ</span></a><a href="#education" class="nav-link"><span
+                        data-i18n="nav_education">การศึกษา</span></a><a href="#projects" class="nav-link"><span
+                        data-i18n="nav_projects">ผลงาน</span></a><a href="#skills" class="nav-link"><span
+                        data-i18n="nav_skills">ทักษะ</span></a><a href="#contact" class="nav-link"><span
+                        data-i18n="nav_contact">ติดต่อ</span></a><span id="nav-line"></span>
+            </nav>
+            <div class="flex shrink-0 gap-1 text-sm font-semibold">
+                <button type="button" class="lang-btn" data-lang="th">TH</button><span>|</span>
+                <button type="button" class="lang-btn" data-lang="en">EN</button>
+            </div>
+            <button type="button" id="menu-btn" class="menu-btn" aria-label="เมนู" aria-controls="menu"
+                aria-expanded="false"><span></span><span></span><span></span>
+            </button>
         </div>
-        <div class="hero-photo" tabindex="0">
-          <img src="assets/images/profile-hero_bg.png" alt="" class="h-full w-full object-cover">
-          <img src="assets/images/profile-hero.png" alt="ณัฐนิชา หิ้นฮั้น" class="hero-person">
-          <img src="assets/images/emphasis.png" alt="" class="emphasis">
+    </header>
+
+    <main>
+        <!-- ========== หน้าแรก ========== -->
+        <section id="home" class="paper relative isolate overflow-hidden">
+            <div class="container-main hero-inner">
+                <div class="hero-text">
+                    <p class="hero-top" data-i18n="h_top">นักศึกษาชั้นปีที่ 3 สาขาเทคโนโลยีดิจิทัลทางการแพทย์
+                        มหาวิทยาลัยวลัยลักษณ์</p>
+                    <h1 class="hero-name" data-i18n="h_name">ณัฐนิชา หิ้นฮั้น</h1>
+                    <p class="hero-role" data-i18n="h_role">นักศึกษาสหกิจศึกษา</p>
+                    <p class="hero-desc" data-i18n="h_desc">นักศึกษาชั้นปีที่ 3 สาขาเทคโนโลยีดิจิทัลทางการแพทย์
+                        <br>ที่มีความสนใจด้าน Data Science,<br>Data Analytics และ Artificial Intelligence<br>มหาวิทยาลัยวลัยลักษณ์</p>
+                    <div class="deco-dots" aria-hidden="true"></div>
+                </div>
+
+                <div class="hero-photo" tabindex="0">
+                    <img src="assets/images/profile-hero_bg.png" alt="" class="h-full w-full object-cover">
+                    <img src="assets/images/profile-hero.png" alt="ณัฐนิชา หิ้นฮั้น" class="hero-person">
+                    <img src="assets/images/emphasis.png" alt="" class="emphasis">
+                </div>
+            </div>
+
+            <div class="bg-brown text-steel">
+                <div class="container-main info-grid">
+                    <div class="info"><span data-i18n="u0">มหาวิทยาลัย</span>
+                        <div class="info-mid"><span class="info-main" data-i18n="u1">มหาวิทยาลัยวลัยลักษณ์</span></div>
+                        <div class="info-sub"><span data-i18n="u2">สำนักวิชาสารสนเทศศาสตร์</span></div>
+                    </div>
+                    <div class="info"><span data-i18n="p0">หลักสูตร / สาขาวิชา</span>
+                        <div class="info-mid"><span class="info-main" data-i18n="p1">วท.บ.
+                                เทคโนโลยีดิจิทัลทางการแพทย์</span></div>
+                        <div class="info-sub"><span data-i18n="p2">นักศึกษาปีที่ 3</span></div>
+                    </div>
+                    <div class="info"><span data-i18n="g0">ประวัติผลการเรียน</span>
+                        <div class="info-mid"><span class="info-gpa">GPAX 3.49</span></div>
+                        <div class="info-sub"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== เกี่ยวกับฉัน ========== -->
+        <section id="about" class="section paper about">
+            <div class="deco bg-grid-lines" aria-hidden="true"></div>
+            <div class="container-main">
+                <div>
+                    <span class="badge">01</span>
+                    <h2 class="title"><span data-i18n="abA">เกี่ยวกับ</span><span class="text-neutral-500"
+                            data-i18n="abB">ฉัน</span></h2>
+                    <div class="rule"></div>
+                </div>
+            </div>
+            <div class="band">
+                <div class="container-main band-text">
+                    <p class="band-title" data-i18n="ab_s">พร้อมเรียนรู้เทคโนโลยีใหม่ พร้อมเติบโตในโลกแห่งข้อมูล และ AI</p>
+                </div>
+            
+            </div>
+
+            <div class="container-main about-grid">
+                <div class="about-photo">
+                    <div class="absolute inset-x-2 bottom-0 top-3 bg-steel/80"></div>
+                    <img src="assets/images/profile-about.png" alt="" class="relative w-full">
+                </div>
+                <div>
+                    <p data-i18n="ab_p">มุ่งมั่นที่จะเรียนรู้อย่างต่อเนื่องและพัฒนาทักษะด้านเทคโนโลยีดิจิทัลทางการแพทย์ โดยให้ความสำคัญกับการประยุกต์ใช้การวิเคราะห์ข้อมูลเพื่อเพิ่มประสิทธิภาพในการดำเนินงาน พร้อมเปิดรับความท้าทายใหม่ๆ และประสบการณ์จริง เพื่อยกระดับทักษะของตนเองอยู่เสมอ</p>
+                    <div class="folders">
+                        <article class="folder bg-[#7393a4]">
+                            <h3><span data-i18n="f1h">สิ่งที่สนใจ</span></h3>
+                            <p data-i18n="f1p">Data Science, Data Analytics, AI และเทคโนโลยีด้านการดูแลสุขภาพ</p>
+                        </article>
+
+                        <article class="folder bg-[#c2c2c2]">
+                            <h3><span data-i18n="f2h">เป้าหมายในการสหกิจ</span></h3>
+                            <p data-i18n="f2p">เรียนรู้กระบวนการทำงานระดับมืออาชีพ
+                                สั่งสมประสบการณ์จากการลงมือปฏิบัติจริง และต่อยอดทักษะด้านการประยุกต์ใช้ AI</p>
+                        </article>
+
+                        <article class="folder bg-[#ffc040]">
+                            <h3><span data-i18n="f3h">จุดแข็งสำคัญ</span></h3>
+                            <p data-i18n="f3p">มีความรับผิดชอบ, ทำงานร่วมกับผู้อื่นได้, ปรับตัวเก่ง,
+                                พร้อมเรียนรู้และเติบโตอยู่เสมอ</p>
+                        </article>
+
+                        <img src="assets/images/cursor.png" alt=""
+                            class="pointer-events-none absolute -bottom-5 right-0 w-8">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== การศึกษาและกิจกรรม ========== -->
+        <section id="education" class="section paper">
+            <div class="deco" aria-hidden="true"><span class="circle s"
+                    style="left:2%;top:8%;width:90px;height:90px;animation-delay:-0s"></span><span class="circle g"
+                    style="left:13%;top:26%;width:100px;height:100px;animation-delay:-1s"></span><span
+                    class="circle s ring"
+                    style="left:17%;top:32%;width:110px;height:110px;animation-delay:-2s"></span><span
+                    class="circle g ring"
+                    style="left:6%;top:52%;width:70px;height:70px;animation-delay:-3s"></span><span class="circle g"
+                    style="left:21%;top:60%;width:70px;height:70px;animation-delay:-4s"></span><span class="circle s"
+                    style="left:8%;top:70%;width:64px;height:64px;animation-delay:-5s"></span><span class="circle g"
+                    style="left:1%;top:90%;width:70px;height:70px;animation-delay:-6s"></span><span class="circle s"
+                    style="left:47%;top:3%;width:76px;height:76px;animation-delay:-7s"></span><span
+                    class="circle s ring"
+                    style="left:88%;top:2%;width:52px;height:52px;animation-delay:-8s"></span><span class="circle g"
+                    style="left:93%;top:5%;width:70px;height:70px;animation-delay:-9s"></span><span
+                    class="circle s ring"
+                    style="left:90%;top:48%;width:100px;height:100px;animation-delay:-10s"></span><span class="circle g"
+                    style="left:86%;top:78%;width:90px;height:90px;animation-delay:-11s"></span></div>
+            <div class="container-main page-grid">
+                <div class="side-head">
+                    <span class="badge">02</span>
+                    <h2 class="title"><span data-i18n="edA">การศึกษาและ</span><span class="text-neutral-500"
+                            data-i18n="edB">กิจกรรม</span></h2>
+                    <div class="rule"></div>
+                </div>
+                <ol class="timeline">
+                    <li class="tl-item">
+                        <article class="card slide">
+                            <p class="flex items-center gap-3 text-sm"><span class="pill !bg-brown text-gold"><span
+                                        data-i18n="e1t">การศึกษา</span></span><span data-i18n="e1y">2567 – ปัจจุบัน
+                                    (ปีที่ 3)</span></p>
+                            <h3 class="mt-2 font-bold" data-i18n="e1h">วท.บ. เทคโนโลยีดิจิทัลทางการแพทย์</h3>
+                            <p class="text-sm" data-i18n="e1d">มหาวิทยาลัยวลัยลักษณ์ · สำนักวิชาสารสนเทศศาสตร์ · GPAX <b
+                                    class="text-gold">3.49</b></p>
+                        </article>
+                    </li>
+
+                    <li class="tl-item">
+                        <article class="card slide">
+                            <p class="flex items-center gap-3 text-sm"><span class="pill text-gold"><span
+                                        data-i18n="e2t">เวิร์กช็อป</span></span><span data-i18n="e2y">2569</span></p>
+                            <h3 class="mt-2 font-bold" data-i18n="e2h">
+                                การประชุมเชิงปฏิบัติการระดับนานาชาติว่าด้วยปัญญาประดิษฐ์และหุ่นยนต์</h3>
+                            <p class="text-sm" data-i18n="e2d">
+                                เข้าร่วมการฝึกอบรมในการประชุมเชิงปฏิบัติการระดับนานาชาติว่าด้วยปัญญาประดิษฐ์และหุ่นยนต์ประยุกต์</p>
+                        </article>
+                    </li>
+
+                    <li class="tl-item">
+                        <article class="card slide">
+                            <p class="flex items-center gap-3 text-sm"><span class="pill text-gold"><span
+                                        data-i18n="e3t">กิจกรรม</span></span><span data-i18n="e3y">2568 - 2569</span>
+                            </p>
+                            <h3 class="mt-2 font-bold" data-i18n="e3h">คณะกรรมการและเหรัญญิก คณะสีมหานทีอัคคีราชันย์
+                            </h3>
+                            <p class="text-sm" data-i18n="e3d">รับผิดชอบด้านการเงิน การจัดทำงบประมาณ และการบัญชีของทีม
+                                ความรับผิดชอบ และทักษะการจัดระบบงานอย่างเป็นระเบียบ</p>
+                        </article>
+                    </li>
+
+                    <li class="tl-item">
+                        <article class="card slide">
+                            <p class="flex items-center gap-3 text-sm"><span class="pill text-gold"><span
+                                        data-i18n="e4t">กิจกรรม</span></span><span data-i18n="e4y">2567 - 2568</span>
+                            </p>
+                            <h3 class="mt-2 font-bold" data-i18n="e4h">ฝ่ายเอกสาร สโมสรนักศึกษาสารสนเทศศาสตร์</h3>
+                            <p class="text-sm" data-i18n="e4d">จัดทำฟอร์มลงทะเบียน-ประเมิน เคลียร์งบสโมสร และร่างโครงการ
+                                แต่ละกิจกรรมที่ทางสโมสรจัด/เข้าร่วม พร้อมทั้งการทำงานร่วมกันเป็นทีมสโมสรนักศึกษา</p>
+                        </article>
+                    </li>
+                </ol>
+            </div>
+        </section>
+        <div class="tape" aria-hidden="true">
+            <div class="tape-track"><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital
+                    Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine
+                    Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital
+                    Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine
+                    Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital
+                    Technology in Medicine Student&nbsp;</span></div>
         </div>
-      </div>
-      <div class="bg-brown text-steel">
-        <div class="container-main info-grid">
-          <div class="info"><span data-i18n="u0">มหาวิทยาลัย</span><div class="info-mid"><span class="info-main" data-i18n="u1">มหาวิทยาลัยวลัยลักษณ์</span></div><div class="info-sub"><span data-i18n="u2">สำนักวิชาสารสนเทศศาสตร์</span></div></div>
-          <div class="info"><span data-i18n="p0">หลักสูตร / สาขาวิชา</span><div class="info-mid"><span class="info-main" data-i18n="p1">วท.บ. เทคโนโลยีดิจิทัลทางการแพทย์</span></div><div class="info-sub"><span data-i18n="p2">นักศึกษาปีที่ 3</span></div></div>
-          <div class="info"><span data-i18n="g0">ประวัติผลการเรียน</span><div class="info-mid"><span class="info-gpa">GPAX 3.49</span></div><div class="info-sub"></div></div>
+
+        <!-- ===== โครงการและประสบการณ์ ===== -->
+        <section id="projects" class="section paper">
+            <div class="deco bg-dots" aria-hidden="true"></div>
+            <div class="deco" aria-hidden="true"><span class="circle s"
+                    style="left:2%;top:8%;width:90px;height:90px;animation-delay:-0s"></span><span class="circle g"
+                    style="left:13%;top:26%;width:100px;height:100px;animation-delay:-1s"></span><span
+                    class="circle s ring"
+                    style="left:17%;top:32%;width:110px;height:110px;animation-delay:-2s"></span><span
+                    class="circle g ring"
+                    style="left:6%;top:52%;width:70px;height:70px;animation-delay:-3s"></span><span class="circle g"
+                    style="left:21%;top:60%;width:70px;height:70px;animation-delay:-4s"></span><span class="circle s"
+                    style="left:8%;top:70%;width:64px;height:64px;animation-delay:-5s"></span><span class="circle g"
+                    style="left:1%;top:90%;width:70px;height:70px;animation-delay:-6s"></span><span class="circle s"
+                    style="left:47%;top:3%;width:76px;height:76px;animation-delay:-7s"></span><span
+                    class="circle s ring"
+                    style="left:88%;top:2%;width:52px;height:52px;animation-delay:-8s"></span><span class="circle g"
+                    style="left:93%;top:5%;width:70px;height:70px;animation-delay:-9s"></span><span
+                    class="circle s ring"
+                    style="left:90%;top:48%;width:100px;height:100px;animation-delay:-10s"></span><span class="circle g"
+                    style="left:86%;top:78%;width:90px;height:90px;animation-delay:-11s"></span></div>
+            <div class="container-main page-grid">
+                <div class="side-head">
+                    <span class="badge">03</span>
+                    <h2 class="title"><span data-i18n="pjA">โครงการและ</span><span class="text-neutral-500"
+                            data-i18n="pjB">ประสบการณ์<br>การปฏิบัติงาน</span></h2>
+                    <div class="rule"></div>
+                </div>
+                <div class="min-w-0 space-y-8">
+                    <article class="card project">
+                        <div class="flex flex-wrap justify-between gap-2"><span class="kicker"
+                                data-i18n="r_k">โครงการวิจัยหลัก</span><span class="date" data-i18n="r_d">• 2568 –
+                                ปัจจุบัน · อยู่ระหว่างดำเนินการ</span></div>
+                        <h3 class="mt-4 font-bold" data-i18n="r_h">
+                            การพัฒนาระบบตรวจจับอาการกำเริบจากโรคภูมิแพ้อากาศในระยะเริ่มต้นที่ถูกกระตุ้นโดยฝุ่นละออง
+                            PM2.5 โดยอาศัยการเรียนรู้ของเครื่องแบบกลุ่ม และสัญญาณทางสรีรวิทยา</h3>
+                        <ul class="checks">
+                            <li data-i18n="r_l0">ข้อมูลแบบบูรณาการที่รวบรวมจากผู้เข้าร่วมการวิจัยจำนวน 36 คน
+                                ประกอบด้วยข้อมูลทางสรีรวิทยา (HRV, EDA และอุณหภูมิผิวหนัง) ข้อมูลทางคลินิก
+                                และข้อมูลสภาพแวดล้อม</li>
+                            <li data-i18n="r_l1">ประมวลผลและทำความสะอาดสัญญาณทางสรีรวิทยาโดยใช้ภาษา Python (Pandas,
+                                NumPy, NeuroKit2) เพื่อสร้างชุดข้อมูลมาตรฐาน</li>
+                            <li data-i18n="r_l2">พัฒนา ปรับจูน และประเมินผลโมเดล Ensemble Machine Learning (LightGBM,
+                                XGBoost, CatBoost) จากฟีเจอร์สรีรวิทยาที่สกัดได้</li>
+                        </ul>
+                        <div class="mt-3 flex flex-wrap gap-2"><span class="tag tag-steel"
+                                data-i18n="k0">PM2.5</span><span class="tag tag-steel"
+                                data-i18n="k1">ภูมิแพ้อากาศ</span><span class="tag tag-steel"
+                                data-i18n="k2">การตรวจพบในระยะเริ่มต้น</span><span class="tag tag-steel"
+                                data-i18n="k3">สัญญาณทางสรีรวิทยา</span><span class="tag tag-steel"
+                                data-i18n="k4">Ensemble Machine Learning</span></div>
+                        <hr>
+                        <h4 class="font-bold" data-i18n="wf">ขั้นตอนการทำงาน</h4>
+                        <ol class="steps">
+                            <li class="step"><span class="num">01</span>
+                                <p data-i18n="s0">การกำหนดปัญหาและการบูรณาการข้อมูล</p>
+                            </li>
+                            <li class="step"><span class="num">02</span>
+                                <p data-i18n="s1">การประมวลผลสัญญาณเบื้องต้น (HRV, EDA, อุณหภูมิผิวหนัง)</p>
+                            </li>
+                            <li class="step"><span class="num">03</span>
+                                <p data-i18n="s2">การสกัดคุณลักษณะและการฝึกสอนแบบจำลอง</p>
+                            </li>
+                            <li class="step"><span class="num">04</span>
+                                <p data-i18n="s3">การประเมินและการปรับจูนประสิทธิภาพ</p>
+                            </li>
+                            <li class="step"><span class="num">05</span>
+                                <p data-i18n="s4">ต้นแบบระบบตรวจจับและแจ้งเตือนตั้งแต่ระยะเริ่มต้น</p>
+                            </li>
+                        </ol>
+                        <hr>
+                        <h4 class="font-bold" data-i18n="tl">เครื่องมือและเทคโนโลยีที่ใช้</h4>
+                        <div class="mt-3 flex flex-wrap gap-2"><span class="tag">Python</span><span
+                                class="tag">Pandas</span><span class="tag">NumPy</span><span
+                                class="tag">NeuroKit2</span><span class="tag">pyHRV</span><span
+                                class="tag">Scikit-learn</span><span class="tag">LightGBM</span><span
+                                class="tag">XGBoost</span><span class="tag">CatBoost</span></div>
+                        <hr>
+                        <div class="flex flex-wrap justify-between gap-2 text-sm"><span data-i18n="r_c">✓
+                                ข้อมูลของผู้เข้าร่วมการวิจัยและข้อมูลดิบถูกเก็บรักษาเป็นความลับ</span><span
+                                class="font-bold text-[#d9481c]" data-i18n="r_x">สุขภาพ × ข้อมูล</span></div>
+                    </article>
+
+                    <article class="card project">
+                        <div class="flex flex-wrap justify-between gap-2"><span class="kicker" data-i18n="j_k">โครงการ ·
+                                สโมสร x สสส.</span><span class="date" data-i18n="j_d">• 2568 – 2569</span></div>
+                        <h3 class="mt-4 font-bold" data-i18n="j_h">Healing Journey –
+                            เส้นทางเยียวยาใจ...พื้นที่ปลอดภัยของความรู้สึก</h3>
+                        <p class="text-sm" data-i18n="j_p">
+                            โครงการส่งเสริมสุขภาวะทางจิตใจและสร้างพื้นที่ปลอดภัยผ่านกิจกรรมสร้างสรรค์
+                            ภายใต้ความร่วมมือระหว่างสโมสรนักศึกษา “สาระสุขโข สโมสร” และ Dek เฮ้ว (สสส.)</p>
+                        <ul class="checks">
+                            <li data-i18n="j_l0">เข้าเวิร์กช็อปและการฝึกอบรม 2 วัน เพื่อเรียนรู้การจัดทำงบประมาณ
+                                การเขียนรายงาน และการบริหารโครงการ</li>
+                            <li data-i18n="j_l1">วางแผนและพัฒนาโครงการส่งเสริมสุขภาวะทางจิตใจ
+                                พร้อมออกแบบกิจกรรมสร้างสรรค์เพื่อสร้างพื้นที่ปลอดภัยในการแบ่งปันความรู้สึก</li>
+                            <li data-i18n="j_l2">ประสานงานและหารือรายละเอียดกับพี่เลี้ยงโครงการ Dek เฮ้ว (สสส.)
+                                รวมถึงติดตามความเรียบร้อยในวันจัดกิจกรรม</li>
+                        </ul>
+                        <hr><a href="https://www.facebook.com/share/p/19wRmHa73Z/" target="_blank" rel="noopener"
+                            class="album"><span data-i18n="al">ประมวลภาพกิจกรรม</span><span class="arrow">↗</span></a>
+                        <a href="https://www.facebook.com/share/p/19wRmHa73Z/" target="_blank" rel="noopener"
+                            class="gallery mt-3">
+                            <div class="gallery-track"><img src="assets/images/activity-01.jpg" alt="ภาพกิจกรรม 1"
+                                    onerror="this.remove()"><img src="assets/images/activity-02.jpg" alt="ภาพกิจกรรม 2"
+                                    onerror="this.remove()"><img src="assets/images/activity-03.jpg" alt="ภาพกิจกรรม 3"
+                                    onerror="this.remove()"><img src="assets/images/activity-04.jpg" alt="ภาพกิจกรรม 4"
+                                    onerror="this.remove()"><img src="assets/images/activity-05.jpg" alt="ภาพกิจกรรม 5"
+                                    onerror="this.remove()"><img src="assets/images/activity-06.jpg" alt="ภาพกิจกรรม 6"
+                                    onerror="this.remove()"><img src="assets/images/activity-07.jpg" alt="ภาพกิจกรรม 7"
+                                    onerror="this.remove()"><img src="assets/images/activity-08.jpg" alt="ภาพกิจกรรม 8"
+                                    onerror="this.remove()"></div>
+                        </a>
+                        <hr>
+                        
+                        <h4 class="font-bold" data-i18n="rs">ทักษะที่เกี่ยวข้อง</h4>
+                        <div class="mt-3 flex flex-wrap gap-2"><span class="tag"
+                                data-i18n="rk0">การวางแผนโครงการ</span><span class="tag"
+                                data-i18n="rk1">การจัดทำงบประมาณ</span><span class="tag"
+                                data-i18n="rk2">การประสานงาน</span><span class="tag"
+                                data-i18n="rk3">การทำงานเป็นทีม</span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <div class="tape" aria-hidden="true">
+            <div class="tape-track"><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital
+                    Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine
+                    Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital
+                    Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine
+                    Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital
+                    Technology in Medicine Student&nbsp;</span></div>
         </div>
-      </div>
-    </section>
-    <!-- ===== เกี่ยวกับฉัน ===== -->
-    <section id="about" class="section paper about">
-      <div class="deco bg-grid-lines" aria-hidden="true"></div>
-      <div class="container-main"><div>
-          <span class="badge">01</span>
-          <h2 class="title"><span data-i18n="abA">เกี่ยวกับ</span><span class="text-neutral-500" data-i18n="abB">ฉัน</span></h2>
-          <div class="rule"></div>
-        </div></div>
-      <div class="band"><div class="container-main band-text"><p class="band-title" data-i18n="ab_s">พร้อมเรียนรู้เทคโนโลยีใหม่ พร้อมเติบโตในโลกแห่งข้อมูล และ AI</p></div></div>
-      <div class="container-main about-grid">
-        <div class="about-photo">
-          <div class="absolute inset-x-2 bottom-0 top-3 bg-steel/80"></div>
-          <img src="assets/images/profile-about.png" alt="" class="relative w-full">
+
+        <!-- ========== ทักษะและเครื่องมือ ========== -->
+        <section id="skills" class="section paper">
+            <div class="deco bg-lines" aria-hidden="true"></div>
+            <div class="container-main page-grid">
+                <div class="side-head">
+                    <span class="badge">04</span>
+                    <h2 class="title"><span data-i18n="sk_A">ทักษะ</span><span class="text-neutral-500"
+                            data-i18n="sk_B">ทาง<br>เทคนิคและ<br>เครื่องมือต่างๆ</span></h2>
+                    <div class="rule"></div>
+                </div>
+                <div class="grid gap-6 md:grid-cols-2">
+                    <article class="card">
+                        <h3 class="box-title" data-i18n="b1">การวิเคราะห์ข้อมูล</h3>
+                        <ul class="space-y-2">
+                            <li class="row">Python (pandas, NumPy)</li>
+                            <li class="row">NeuroKit2 &amp; pyHRV</li>
+                            <li class="row">Data Cleaning &amp; Preprocessing</li>
+                            <li class="row">LightGBM, XGBoost, CatBoost</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3 class="box-title" data-i18n="b2">ฐานข้อมูลและระบบ Cloud</h3>
+                        <ul class="space-y-2">
+                            <li class="row">SQL (Queries, Schema, Relations)</li>
+                            <li class="row">Supabase &amp; Firebase</li>
+                            <li class="row">Healthcare Data Structuring</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3 class="box-title" data-i18n="b3">การพัฒนาเว็บไซต์</h3>
+                        <ul class="space-y-2">
+                            <li class="row">HTML5 &amp; CSS3 (Responsive Design)</li>
+                            <li class="row">JavaScript</li>
+                            <li class="row">Node.js</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3 class="box-title" data-i18n="b4">เครื่องมือและฮาร์ดแวร์</h3>
+                        <ul class="space-y-2">
+                            <li class="row">Visual Studio Code</li>
+                            <li class="row">Git &amp; GitHub Version Control</li>
+                            <li class="row">Arduino IDE</li>
+                        </ul>
+                    </article>
+                    <article class="card md:col-span-2">
+                        <h3 class="box-title" data-i18n="soft">ทักษะ</h3>
+                        <div class="mt-3 flex flex-wrap gap-2"><span class="tag" data-i18n="sk0">✦
+                                การแก้ปัญหา</span><span class="tag" data-i18n="sk1">✦
+                                การทำงานเป็นทีมและความร่วมมือ</span><span class="tag" data-i18n="sk2">✦
+                                มีความรับผิดชอบ</span><span class="tag" data-i18n="sk3">✦
+                                เรียนรู้เร็วและปรับตัวได้ดี</span><span class="tag" data-i18n="sk4">✦ Figma</span><span
+                                class="tag" data-i18n="sk5">✦ Canva</span><span class="tag" data-i18n="sk6">✦ Adobe
+                                Photoshop</span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ติดต่อ ========== -->
+        <section id="contact" class="relative bg-brown pb-14 text-steel">
+            <div class="torn" aria-hidden="true"></div>
+            <div class="container-main contact-grid">
+                <div>
+                    <span class="badge">05</span>
+                    <h2 class="mt-2 text-4xl font-bold" data-i18n="c_t">ติดต่อ</h2>
+                    <div class="rule !bg-steel"></div>
+                    <p class="mt-4 text-5xl font-bold leading-tight text-gold md:text-6xl" data-i18n="c_b">
+                        ติดต่อ<br>สอบถาม!</p>
+                    <p class="mt-3 mb-6" data-i18n="c_p">ดิฉันเป็นนักศึกษาสหกิจศึกษา พร้อมเรียนรู้ พัฒนาทักษะ
+                        และประยุกต์ใช้ความรู้ในการทำงานจริง</p>
+                    <div class="contact-list">
+                        <a href="tel:0909025438" class="contact-row" target="_blank" rel="noopener"><svg
+                                viewBox="0 0 24 24" class="size-6 shrink-0 fill-none stroke-gold stroke-2">
+                                <path
+                                    d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
+                            </svg><span class="min-w-0 flex-1"><b class="block text-cream"><span
+                                        data-i18n="c1">เบอร์โทรศัพท์</span></b><span
+                                    class="break-words">090-902-5438</span></span><span class="go">↗</span></a>
+                        <a href="mailto:natthanicha.hi67@gmail.com" class="contact-row" target="_blank"
+                            rel="noopener"><svg viewBox="0 0 24 24"
+                                class="size-6 shrink-0 fill-none stroke-gold stroke-2">
+                                <rect x="3" y="5" width="18" height="14" />
+                                <path d="m3 6 9 7 9-7" />
+                            </svg><span class="min-w-0 flex-1"><b class="block text-cream"><span
+                                        data-i18n="c2">อีเมล</span></b><span
+                                    class="break-words">natthanicha.hi67@gmail.com</span></span><span
+                                class="go">↗</span></a>
+                        <a href="https://maps.google.com/?q=Walailak+University" class="contact-row" target="_blank"
+                            rel="noopener"><svg viewBox="0 0 24 24"
+                                class="size-6 shrink-0 fill-none stroke-gold stroke-2">
+                                <path d="M12 21s-7-6-7-12a7 7 0 0 1 14 0c0 6-7 12-7 12z" />
+                                <circle cx="12" cy="9" r="2.5" />
+                            </svg><span class="min-w-0 flex-1"><b class="block text-cream"><span
+                                        data-i18n="c3">ที่อยู่</span></b><span class="break-words"><span
+                                        data-i18n="c4">222 ต.ไทยบุรี, อ.ท่าศาลา, จ.นครศรีธรรมราช
+                                        80160</span></span></span><span class="go">↗</span></a>
+                    </div>
+                </div>
+                <form id="contact-form" class="paper space-y-4 self-start rounded-2xl p-6 text-brown shadow-xl md:p-8">
+                    <h3 class="border-b-2 border-brown pb-2 text-3xl font-bold" data-i18n="fm">ส่งข้อความ</h3>
+                    <label class="block"><span class="text-sm font-bold" data-i18n="n">ชื่อ / องค์กร*</span><input
+                            type="text" name="name" required class="input" data-i18n-ph="n_ph"
+                            placeholder="เช่น ฝ่ายบุคคล / ชื่อบริษัท"></label>
+                    <label class="block"><span class="text-sm font-bold" data-i18n="m">อีเมลของคุณ*</span><input
+                            type="email" name="email" required class="input" data-i18n-ph="m_ph"
+                            placeholder="name@company.com"></label>
+                    <label class="block"><span class="text-sm font-bold" data-i18n="g">ข้อความ*</span><textarea
+                            name="message" rows="4" required class="input" data-i18n-ph="g_ph"
+                            placeholder="สวัสดีคุณณัฐนิชา บริษัทของเราสนใจที่จะพูดคุยเรื่องการฝึกงาน..."></textarea></label>
+                    <button type="submit" class="send"><span data-i18n="send">ส่งอีเมล ↗</span></button>
+                    <p id="form-status" class="text-center text-sm font-semibold" role="status"></p>
+                    <p class="text-center text-xs" data-i18n="note">ข้อความจะถูกส่งถึง natthanicha.hi67@gmail.com</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== แถบ footer ล่างสุด ========== -->
+    <footer class="bg-gold py-3 text-brown">
+        <div class="container-main flex flex-wrap items-center justify-between gap-3">
+            <a href="#home" class="flex items-center gap-2 font-bold leading-tight"><img src="assets/images/logo.png"
+                    alt="" class="logo-img"><span data-i18n="brand">ณัฐนิชา<br>หิ้นฮั้น</span></a>
+            <p>© 2026 Natthanicha Hinhan</p>
+            <div class="flex shrink-0 gap-1 text-sm font-semibold"><button type="button" class="lang-btn"
+                    data-lang="th">TH</button><span>|</span><button type="button" class="lang-btn"
+                    data-lang="en">EN</button></div>
         </div>
-        <div>
-          <p data-i18n="ab_p">มุ่งมั่นที่จะเรียนรู้อย่างต่อเนื่องและพัฒนาทักษะด้านเทคโนโลยีดิจิทัลทางการแพทย์ โดยให้ความสำคัญกับการประยุกต์ใช้การวิเคราะห์ข้อมูลเพื่อเพิ่มประสิทธิภาพในการดำเนินงาน พร้อมเปิดรับความท้าทายใหม่ๆ และประสบการณ์จริง เพื่อยกระดับทักษะของตนเองอยู่เสมอ</p>
-          <div class="folders">
-            <article class="folder bg-[#7393a4]">
-              <h3><span data-i18n="f1h">สิ่งที่สนใจ</span></h3>
-              <p data-i18n="f1p">Data Science, Data Analytics, AI และเทคโนโลยีด้านการดูแลสุขภาพ</p>
-            </article><article class="folder bg-[#c2c2c2]">
-              <h3><span data-i18n="f2h">เป้าหมายในการสหกิจ</span></h3>
-              <p data-i18n="f2p">เรียนรู้กระบวนการทำงานระดับมืออาชีพ สั่งสมประสบการณ์จากการลงมือปฏิบัติจริง และต่อยอดทักษะด้านการประยุกต์ใช้ AI</p>
-            </article><article class="folder bg-[#ffc040]">
-              <h3><span data-i18n="f3h">จุดแข็งสำคัญ</span></h3>
-              <p data-i18n="f3p">มีความรับผิดชอบ, ทำงานร่วมกับผู้อื่นได้, ปรับตัวเก่ง, พร้อมเรียนรู้และเติบโตอยู่เสมอ</p>
-            </article>
-            <img src="assets/images/cursor.png" alt="" class="pointer-events-none absolute -bottom-6 right-0 w-8">
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- ===== การศึกษาและกิจกรรม ===== -->
-    <section id="education" class="section paper">
-      <div class="deco" aria-hidden="true"><span class="circle s" style="left:2%;top:8%;width:90px;height:90px;animation-delay:-0s"></span><span class="circle g" style="left:13%;top:26%;width:100px;height:100px;animation-delay:-1s"></span><span class="circle s ring" style="left:17%;top:32%;width:110px;height:110px;animation-delay:-2s"></span><span class="circle g ring" style="left:6%;top:52%;width:70px;height:70px;animation-delay:-3s"></span><span class="circle g" style="left:21%;top:60%;width:70px;height:70px;animation-delay:-4s"></span><span class="circle s" style="left:8%;top:70%;width:64px;height:64px;animation-delay:-5s"></span><span class="circle g" style="left:1%;top:90%;width:70px;height:70px;animation-delay:-6s"></span><span class="circle s" style="left:47%;top:3%;width:76px;height:76px;animation-delay:-7s"></span><span class="circle s ring" style="left:88%;top:2%;width:52px;height:52px;animation-delay:-8s"></span><span class="circle g" style="left:93%;top:5%;width:70px;height:70px;animation-delay:-9s"></span><span class="circle s ring" style="left:90%;top:48%;width:100px;height:100px;animation-delay:-10s"></span><span class="circle g" style="left:86%;top:78%;width:90px;height:90px;animation-delay:-11s"></span></div>
-      <div class="container-main page-grid">
-        <div class="side-head">
-          <span class="badge">02</span>
-          <h2 class="title"><span data-i18n="edA">การศึกษาและ</span><span class="text-neutral-500" data-i18n="edB">กิจกรรม</span></h2>
-          <div class="rule"></div>
-        </div>
-        <ol class="timeline">
-          <li class="tl-item">
-            <article class="card slide">
-              <p class="flex items-center gap-3 text-sm"><span class="pill !bg-brown text-gold"><span data-i18n="e1t">การศึกษา</span></span><span data-i18n="e1y">2567 – ปัจจุบัน (ปีที่ 3)</span></p>
-              <h3 class="mt-2 font-bold" data-i18n="e1h">วท.บ. เทคโนโลยีดิจิทัลทางการแพทย์</h3>
-              <p class="text-sm" data-i18n="e1d">มหาวิทยาลัยวลัยลักษณ์ · สำนักวิชาสารสนเทศศาสตร์ · GPAX <b class="text-gold">3.49</b></p>
-            </article>
-          </li><li class="tl-item">
-            <article class="card slide">
-              <p class="flex items-center gap-3 text-sm"><span class="pill text-gold"><span data-i18n="e2t">เวิร์กช็อป</span></span><span data-i18n="e2y">2569</span></p>
-              <h3 class="mt-2 font-bold" data-i18n="e2h">การประชุมเชิงปฏิบัติการระดับนานาชาติว่าด้วยปัญญาประดิษฐ์และหุ่นยนต์</h3>
-              <p class="text-sm" data-i18n="e2d">เข้าร่วมการฝึกอบรมในการประชุมเชิงปฏิบัติการระดับนานาชาติว่าด้วย ปัญญาประดิษฐ์และหุ่นยนต์ประยุกต์</p>
-            </article>
-          </li><li class="tl-item">
-            <article class="card slide">
-              <p class="flex items-center gap-3 text-sm"><span class="pill text-gold"><span data-i18n="e3t">กิจกรรม</span></span><span data-i18n="e3y">2568 - 2569</span></p>
-              <h3 class="mt-2 font-bold" data-i18n="e3h">คณะกรรมการและเหรัญญิก คณะสีมหานทีอัคคีราชันย์</h3>
-              <p class="text-sm" data-i18n="e3d">รับผิดชอบด้านการเงิน การจัดทำงบประมาณ และการบัญชีของทีม ความรับผิดชอบ และทักษะการจัดระบบงานอย่างเป็นระเบียบ</p>
-            </article>
-          </li><li class="tl-item">
-            <article class="card slide">
-              <p class="flex items-center gap-3 text-sm"><span class="pill text-gold"><span data-i18n="e4t">กิจกรรม</span></span><span data-i18n="e4y">2567 - 2568</span></p>
-              <h3 class="mt-2 font-bold" data-i18n="e4h">ฝ่ายเอกสาร สโมสรนักศึกษาสารสนเทศศาสตร์</h3>
-              <p class="text-sm" data-i18n="e4d">จัดทำฟอร์มลงทะเบียน-ประเมิน เคลียร์งบสโมสร และร่างโครงการ แต่ละกิจกรรมที่ทางสโมสรจัด/เข้าร่วม พร้อมทั้งการทำงานร่วมกันเป็นทีมสโมสรนักศึกษา</p>
-            </article>
-          </li>
-        </ol>
-      </div>
-    </section>
-    <div class="tape" aria-hidden="true"><div class="tape-track"><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span></div></div>
-    <!-- ===== โครงการและประสบการณ์ ===== -->
-    <section id="projects" class="section paper">
-      <div class="deco bg-dots" aria-hidden="true"></div>
-      <div class="deco" aria-hidden="true"><span class="circle s" style="left:2%;top:8%;width:90px;height:90px;animation-delay:-0s"></span><span class="circle g" style="left:13%;top:26%;width:100px;height:100px;animation-delay:-1s"></span><span class="circle s ring" style="left:17%;top:32%;width:110px;height:110px;animation-delay:-2s"></span><span class="circle g ring" style="left:6%;top:52%;width:70px;height:70px;animation-delay:-3s"></span><span class="circle g" style="left:21%;top:60%;width:70px;height:70px;animation-delay:-4s"></span><span class="circle s" style="left:8%;top:70%;width:64px;height:64px;animation-delay:-5s"></span><span class="circle g" style="left:1%;top:90%;width:70px;height:70px;animation-delay:-6s"></span><span class="circle s" style="left:47%;top:3%;width:76px;height:76px;animation-delay:-7s"></span><span class="circle s ring" style="left:88%;top:2%;width:52px;height:52px;animation-delay:-8s"></span><span class="circle g" style="left:93%;top:5%;width:70px;height:70px;animation-delay:-9s"></span><span class="circle s ring" style="left:90%;top:48%;width:100px;height:100px;animation-delay:-10s"></span><span class="circle g" style="left:86%;top:78%;width:90px;height:90px;animation-delay:-11s"></span></div>
-      <div class="container-main page-grid">
-        <div class="side-head">
-          <span class="badge">03</span>
-          <h2 class="title"><span data-i18n="pjA">โครงการและ</span><span class="text-neutral-500" data-i18n="pjB">ประสบการณ์<br>การปฏิบัติงาน</span></h2>
-          <div class="rule"></div>
-        </div>
-        <div class="min-w-0 space-y-8">
-          <article class="card project">
-            <div class="flex flex-wrap justify-between gap-2"><span class="kicker" data-i18n="r_k">โครงการวิจัยหลัก</span><span class="date" data-i18n="r_d">• 2568 – ปัจจุบัน · อยู่ระหว่างดำเนินการ</span></div>
-            <h3 class="mt-4 font-bold" data-i18n="r_h">การพัฒนาระบบตรวจจับอาการกำเริบจากโรคภูมิแพ้อากาศในระยะเริ่มต้นที่ถูกกระตุ้นโดยฝุ่นละออง PM2.5 โดยอาศัยการเรียนรู้ของเครื่องแบบกลุ่ม และสัญญาณทางสรีรวิทยา</h3>
-            <ul class="checks"><li data-i18n="r_l0">ข้อมูลแบบบูรณาการที่รวบรวมจากผู้เข้าร่วมการวิจัยจำนวน 36 คน ประกอบด้วยข้อมูลทางสรีรวิทยา (HRV, EDA และอุณหภูมิผิวหนัง) ข้อมูลทางคลินิก และข้อมูลสภาพแวดล้อม</li><li data-i18n="r_l1">ประมวลผลและทำความสะอาดสัญญาณทางสรีรวิทยาโดยใช้ภาษา Python (Pandas, NumPy, NeuroKit2) เพื่อสร้างชุดข้อมูลมาตรฐาน</li><li data-i18n="r_l2">พัฒนา ปรับจูน และประเมินผลโมเดล Ensemble Machine Learning (LightGBM, XGBoost, CatBoost) จากฟีเจอร์สรีรวิทยาที่สกัดได้</li></ul>
-            <div class="mt-3 flex flex-wrap gap-2"><span class="tag tag-steel" data-i18n="k0">PM2.5</span><span class="tag tag-steel" data-i18n="k1">ภูมิแพ้อากาศ</span><span class="tag tag-steel" data-i18n="k2">การตรวจพบในระยะเริ่มต้น</span><span class="tag tag-steel" data-i18n="k3">สัญญาณทางสรีรวิทยา</span><span class="tag tag-steel" data-i18n="k4">Ensemble Machine Learning</span></div>
-            <hr><h4 class="font-bold" data-i18n="wf">ขั้นตอนการทำงาน</h4>
-            <ol class="steps"><li class="step"><span class="num">01</span><p data-i18n="s0">การกำหนดปัญหาและการบูรณาการข้อมูล</p></li><li class="step"><span class="num">02</span><p data-i18n="s1">การประมวลผลสัญญาณเบื้องต้น (HRV, EDA, อุณหภูมิผิวหนัง)</p></li><li class="step"><span class="num">03</span><p data-i18n="s2">การสกัดคุณลักษณะและการฝึกสอนแบบจำลอง</p></li><li class="step"><span class="num">04</span><p data-i18n="s3">การประเมินและการปรับจูนประสิทธิภาพ</p></li><li class="step"><span class="num">05</span><p data-i18n="s4">ต้นแบบระบบตรวจจับและแจ้งเตือนตั้งแต่ระยะเริ่มต้น</p></li></ol>
-            <hr><h4 class="font-bold" data-i18n="tl">เครื่องมือและเทคโนโลยีที่ใช้</h4>
-            <div class="mt-3 flex flex-wrap gap-2"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">NeuroKit2</span><span class="tag">pyHRV</span><span class="tag">Scikit-learn</span><span class="tag">LightGBM</span><span class="tag">XGBoost</span><span class="tag">CatBoost</span></div>
-            <hr><div class="flex flex-wrap justify-between gap-2 text-sm"><span data-i18n="r_c">✓ ข้อมูลของผู้เข้าร่วมการวิจัยและข้อมูลดิบถูกเก็บรักษาเป็นความลับ</span><span class="font-bold text-[#d9481c]" data-i18n="r_x">สุขภาพ × ข้อมูล</span></div>
-          </article>
-          <article class="card project">
-            <div class="flex flex-wrap justify-between gap-2"><span class="kicker" data-i18n="j_k">โครงการ · สโมสร x สสส.</span><span class="date" data-i18n="j_d">• 2568 – 2569</span></div>
-            <h3 class="mt-4 font-bold" data-i18n="j_h">Healing Journey – เส้นทางเยียวยาใจ...พื้นที่ปลอดภัยของความรู้สึก</h3>
-            <p class="text-sm" data-i18n="j_p">โครงการส่งเสริมสุขภาวะทางจิตใจและสร้างพื้นที่ปลอดภัยผ่านกิจกรรมสร้างสรรค์ ภายใต้ความร่วมมือระหว่างสโมสรนักศึกษา “สาระสุขโข สโมสร” และ Dek เฮ้ว (สสส.)</p>
-            <ul class="checks"><li data-i18n="j_l0">เข้าเวิร์กช็อปและการฝึกอบรม 2 วัน เพื่อเรียนรู้การจัดทำงบประมาณ การเขียนรายงาน และการบริหารโครงการ</li><li data-i18n="j_l1">วางแผนและพัฒนาโครงการส่งเสริมสุขภาวะทางจิตใจ พร้อมออกแบบกิจกรรมสร้างสรรค์เพื่อสร้างพื้นที่ปลอดภัยในการแบ่งปันความรู้สึก</li><li data-i18n="j_l2">ประสานงานและหารือรายละเอียดกับพี่เลี้ยงโครงการ Dek เฮ้ว (สสส.) รวมถึงติดตามความเรียบร้อยในวันจัดกิจกรรม</li></ul>
-            <hr><a href="https://www.facebook.com/share/p/19wRmHa73Z/" target="_blank" rel="noopener" class="album"><span data-i18n="al">ประมวลภาพกิจกรรม</span><span class="arrow">↗</span></a>
-            <a href="https://www.facebook.com/share/p/19wRmHa73Z/" target="_blank" rel="noopener" class="gallery mt-3"><div class="gallery-track"><img src="assets/images/activity-01.jpg" alt="ภาพกิจกรรม 1" onerror="this.remove()"><img src="assets/images/activity-02.jpg" alt="ภาพกิจกรรม 2" onerror="this.remove()"><img src="assets/images/activity-03.jpg" alt="ภาพกิจกรรม 3" onerror="this.remove()"><img src="assets/images/activity-04.jpg" alt="ภาพกิจกรรม 4" onerror="this.remove()"><img src="assets/images/activity-05.jpg" alt="ภาพกิจกรรม 5" onerror="this.remove()"><img src="assets/images/activity-06.jpg" alt="ภาพกิจกรรม 6" onerror="this.remove()"><img src="assets/images/activity-07.jpg" alt="ภาพกิจกรรม 7" onerror="this.remove()"><img src="assets/images/activity-08.jpg" alt="ภาพกิจกรรม 8" onerror="this.remove()"></div></a>
-            <hr><h4 class="font-bold" data-i18n="rs">ทักษะที่เกี่ยวข้อง</h4>
-            <div class="mt-3 flex flex-wrap gap-2"><span class="tag" data-i18n="rk0">การวางแผนโครงการ</span><span class="tag" data-i18n="rk1">การจัดทำงบประมาณ</span><span class="tag" data-i18n="rk2">การประสานงาน</span><span class="tag" data-i18n="rk3">การทำงานเป็นทีม</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-    <div class="tape" aria-hidden="true"><div class="tape-track"><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span><span>✦ Digital Technology in Medicine Student&nbsp;</span></div></div>
-    <!-- ===== ทักษะและเครื่องมือ ===== -->
-    <section id="skills" class="section paper">
-      <div class="deco bg-lines" aria-hidden="true"></div>
-      <div class="container-main page-grid">
-        <div class="side-head">
-          <span class="badge">04</span>
-          <h2 class="title"><span data-i18n="sk_A">ทักษะ</span><span class="text-neutral-500" data-i18n="sk_B">ทาง<br>เทคนิคและ<br>เครื่องมือต่างๆ</span></h2>
-          <div class="rule"></div>
-        </div>
-        <div class="grid gap-6 md:grid-cols-2">
-          <article class="card"><h3 class="box-title" data-i18n="b1">การวิเคราะห์ข้อมูล</h3><ul class="space-y-2"><li class="row">Python (pandas, NumPy)</li><li class="row">NeuroKit2 &amp; pyHRV</li><li class="row">Data Cleaning &amp; Preprocessing</li><li class="row">LightGBM, XGBoost, CatBoost</li></ul></article><article class="card"><h3 class="box-title" data-i18n="b2">ฐานข้อมูลและระบบ Cloud</h3><ul class="space-y-2"><li class="row">SQL (Queries, Schema, Relations)</li><li class="row">Supabase &amp; Firebase</li><li class="row">Healthcare Data Structuring</li></ul></article><article class="card"><h3 class="box-title" data-i18n="b3">การพัฒนาเว็บไซต์</h3><ul class="space-y-2"><li class="row">HTML5 &amp; CSS3 (Responsive Design)</li><li class="row">JavaScript</li><li class="row">Node.js</li></ul></article><article class="card"><h3 class="box-title" data-i18n="b4">เครื่องมือและฮาร์ดแวร์</h3><ul class="space-y-2"><li class="row">Visual Studio Code</li><li class="row">Git &amp; GitHub Version Control</li><li class="row">Arduino IDE</li></ul></article>
-          <article class="card md:col-span-2"><h3 class="box-title" data-i18n="soft">ทักษะ</h3><div class="mt-3 flex flex-wrap gap-2"><span class="tag" data-i18n="sk0">✦ การแก้ปัญหา</span><span class="tag" data-i18n="sk1">✦ การทำงานเป็นทีมและความร่วมมือ</span><span class="tag" data-i18n="sk2">✦ มีความรับผิดชอบ</span><span class="tag" data-i18n="sk3">✦ เรียนรู้เร็วและปรับตัวได้ดี</span><span class="tag" data-i18n="sk4">✦ Figma</span><span class="tag" data-i18n="sk5">✦ Canva</span><span class="tag" data-i18n="sk6">✦ Adobe Photoshop</span></div></article>
-        </div>
-      </div>
-    </section>
-    <!-- ===== ติดต่อ ===== -->
-    <section id="contact" class="relative bg-brown pb-14 text-steel">
-      <div class="torn" aria-hidden="true"></div>
-      <div class="container-main contact-grid">
-        <div>
-          <span class="badge">05</span>
-          <h2 class="mt-2 text-4xl font-bold" data-i18n="c_t">ติดต่อ</h2>
-          <div class="rule !bg-steel"></div>
-          <p class="mt-4 text-5xl font-bold leading-tight text-gold md:text-6xl" data-i18n="c_b">ติดต่อ<br>สอบถาม!</p>
-          <p class="mt-3 mb-6" data-i18n="c_p">ดิฉันเป็นนักศึกษาสหกิจศึกษา พร้อมเรียนรู้ พัฒนาทักษะ และประยุกต์ใช้ความรู้ในการทำงานจริง</p>
-          <div class="contact-list">
-          <a href="tel:0909025438" class="contact-row" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="size-6 shrink-0 fill-none stroke-gold stroke-2"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span class="min-w-0 flex-1"><b class="block text-cream"><span data-i18n="c1">เบอร์โทรศัพท์</span></b><span class="break-words">090-902-5438</span></span><span class="go">↗</span></a>
-          <a href="mailto:natthanicha.hi67@gmail.com" class="contact-row" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="size-6 shrink-0 fill-none stroke-gold stroke-2"><rect x="3" y="5" width="18" height="14"/><path d="m3 6 9 7 9-7"/></svg><span class="min-w-0 flex-1"><b class="block text-cream"><span data-i18n="c2">อีเมล</span></b><span class="break-words">natthanicha.hi67@gmail.com</span></span><span class="go">↗</span></a>
-          <a href="https://maps.google.com/?q=Walailak+University" class="contact-row" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="size-6 shrink-0 fill-none stroke-gold stroke-2"><path d="M12 21s-7-6-7-12a7 7 0 0 1 14 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span class="min-w-0 flex-1"><b class="block text-cream"><span data-i18n="c3">ที่อยู่</span></b><span class="break-words"><span data-i18n="c4">222 ต.ไทยบุรี, อ.ท่าศาลา, จ.นครศรีธรรมราช 80160</span></span></span><span class="go">↗</span></a>
-          </div>
-        </div>
-        <form id="contact-form" class="paper space-y-4 self-start rounded-2xl p-6 text-brown shadow-xl md:p-8">
-          <h3 class="border-b-2 border-brown pb-2 text-3xl font-bold" data-i18n="fm">ส่งข้อความ</h3>
-          <label class="block"><span class="text-sm font-bold" data-i18n="n">ชื่อ / องค์กร*</span><input type="text" name="name" required class="input" data-i18n-ph="n_ph" placeholder="เช่น ฝ่ายบุคคล / ชื่อบริษัท"></label>
-          <label class="block"><span class="text-sm font-bold" data-i18n="m">อีเมลของคุณ*</span><input type="email" name="email" required class="input" data-i18n-ph="m_ph" placeholder="name@company.com"></label>
-          <label class="block"><span class="text-sm font-bold" data-i18n="g">ข้อความ*</span><textarea name="message" rows="4" required class="input" data-i18n-ph="g_ph" placeholder="สวัสดีคุณณัฐนิชา บริษัทของเราสนใจที่จะพูดคุยเรื่องการฝึกงาน..."></textarea></label>
-          <button type="submit" class="send"><span data-i18n="send">ส่งอีเมล ↗</span></button>
-          <p id="form-status" class="text-center text-sm font-semibold" role="status"></p>
-          <p class="text-center text-xs" data-i18n="note">ข้อความจะถูกส่งถึง natthanicha.hi67@gmail.com</p>
-        </form>
-      </div>
-    </section>
-  </main>
-  <footer class="bg-gold py-3 text-brown">
-    <div class="container-main flex flex-wrap items-center justify-between gap-3">
-      <a href="#home" class="flex items-center gap-2 font-bold leading-tight"><img src="assets/images/logo.png" alt="" class="logo-img"><span data-i18n="brand">ณัฐนิชา<br>หิ้นฮั้น</span></a>
-      <p>© 2026 Natthanicha Hinhan</p>
-      <div class="flex shrink-0 gap-1 text-sm font-semibold"><button type="button" class="lang-btn" data-lang="th">TH</button><span>|</span><button type="button" class="lang-btn" data-lang="en">EN</button></div>
-    </div>
-  </footer>
-  <script src="js/lang/th.js"></script>
-  <script src="js/lang/en.js"></script>
-  <script src="js/language.js"></script>
-  <script src="js/menu.js"></script>
-  <script src="js/animations.js"></script>
-  <script src="js/main.js"></script>
+    </footer>
+    <script src="js/lang/th.js"></script>
+    <script src="js/lang/en.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
 </body>
+
 </html>

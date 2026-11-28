@@ -60,7 +60,7 @@
   .site-nav { @apply relative flex gap-8 text-sm font-semibold; }
   .menu-btn { display: none; }
 
-  /* มือถือและแท็บเล็ต: เมนูสามขีด */
+  /* Responsive มือถือและแท็บเล็ต: เมนูสามขีด */
   @media (max-width: 63.999rem) {
     header .container-main { flex-wrap: nowrap; gap: 0.75rem; }
     header .container-main > a { margin-right: auto; }
@@ -111,7 +111,7 @@
   .about-grid p { @apply text-[0.9rem]; }
   .about-photo { @apply relative mx-auto h-[17.7rem] w-[12.9rem] self-start; }
   .about-photo div { @apply absolute bottom-0 left-3 right-0 top-2 bg-steel/80; }
-  .about-photo img { @apply relative h-full w-full object-contain object-bottom; }
+  .about-photo img { @apply relative z-10 h-full w-full origin-bottom object-contain object-bottom;transform: scale(1.18);} /* ขยายภาพ ~15% */
   .folders { @apply relative mt-6 grid gap-[1.7rem] md:grid-cols-3; }
   .folder { @apply relative min-h-[12rem] rounded-2xl p-4 pt-3 shadow-[0.3rem_0.35rem_0_rgb(0_0_0/.6)]; }
   .folder::before { content: ""; @apply absolute inset-x-0 top-0 h-11 rounded-t-2xl bg-white/90; clip-path: polygon(40% 0, 100% 0, 100% 100%, 49% 100%); }
