@@ -13,7 +13,7 @@ form.addEventListener("submit", async (event) => {
   // ยังไม่ได้ใส่ key: เปิดแอปอีเมลแทน
   if (ACCESS_KEY.startsWith("ใส่")) {
     const body = encodeURIComponent(`${data.message}\n\n${data.name} (${data.email})`);
-    location.href = `mailto:natthanicha.hi67@gmail.com?subject=${encodeURIComponent(data.name)}&body=${body}`;
+    location.href = `mailto:natthanicha.hi@mail.wu.ac.th?subject=${encodeURIComponent(data.name)}&body=${body}`;
     return;
   }
 

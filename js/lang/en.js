@@ -54,7 +54,7 @@ window.LANG.en = {
   "pjA": "Projects &amp; ",
   "pjB": "Practical<br>Experience",
   "r_k": "Main Research Project",
-  "r_d": "• 2025 – Present · Ongoing",
+  "r_d": "• 2025 – Present",
   "r_h": "Development of an Early Detection System for PM2.5 Induced Allergic Rhinitis Exacerbation Using Ensemble Machine Learning and Physiological Signals",
   "r_l0": "Integrated data collected from 36 research participants include physiological data (HRV, EDA, and Skin Temperature), clinical data, and environmental data.",
   "r_l1": "Process and clean physiological signals using Python (Pandas, NumPy, NeuroKit2) to create a standardized dataset.",
@@ -110,6 +110,6 @@ window.LANG.en = {
   "g_ph": "Hello Natthanicha, our company is interested in talking about the internship...",
   "g": "Message*",
   "send": "Send Email ↗&#xFE0E;",
-  "note": "Your message will be sent to natthanicha.hi67@gmail.com",
+  "note": "Your message will be sent to natthanicha.hi@mail.wu.ac.th",
   "brand": "Natthanicha<br>Hinhan"
 };
